@@ -1,0 +1,8 @@
+/build/
+/dist/
+/.vs/
+*.pdb
+*.ilk
+*.zip
+*.user
+*.suo
