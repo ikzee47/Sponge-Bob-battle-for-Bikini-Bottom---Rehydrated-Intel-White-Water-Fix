@@ -1,0 +1,18 @@
+SPONGEBOB INTEL WATER FIX v1.0.0
+
+1. Close the game.
+2. Open the game folder and go to Pineapple\Binaries\Win64.
+3. Copy d3d11.dll, dxgi.dll, and intel_water_fix.dll beside
+   Pineapple-Win64-Shipping.exe.
+4. Launch normally through Steam.
+
+UNINSTALL
+
+Close the game and remove those same three DLL files.
+
+CONFLICTS
+
+Do not overwrite an existing d3d11.dll or dxgi.dll from ReShade, Special K,
+or another graphics wrapper.
+
+Tested on Intel Arc B580. Other Intel GPUs may vary.
